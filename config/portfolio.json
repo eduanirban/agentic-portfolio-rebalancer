@@ -1,0 +1,8 @@
+{
+  "assets": {
+    "AAPL": 0.4,
+    "GOOGL": 0.3,
+    "MSFT": 0.3
+  },
+  "rebalance_frequency": "monthly"
+}
